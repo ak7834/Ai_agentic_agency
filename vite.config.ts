@@ -4,9 +4,10 @@ import fs from 'fs';
 import path from 'path';
 import { defineConfig } from 'vite';
 
-export default defineConfig({
-  base: '/Ai_agentic_agency/',
-  plugins: [
+export default defineConfig(() => {
+  return {
+    base: '/Ai_agentic_agency/',
+    plugins: [
     react(),
     tailwindcss(),
     {
