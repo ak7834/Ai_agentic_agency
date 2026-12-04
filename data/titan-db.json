@@ -1,0 +1,1281 @@
+{
+  "schemaVersion": "compact-1-1-1-5-v2",
+  "companyName": "TITAN Studio",
+  "owner": {
+    "id": "OWNER",
+    "username": "owner",
+    "name": "Ajay Sharma",
+    "title": "Boss & Company Founder",
+    "roleLevel": "OWNER",
+    "workerKind": "HUMAN",
+    "departmentId": null,
+    "teamId": null,
+    "managerId": null,
+    "avatarUrl": "/src/assets/images/avatar_company_owner_1796365209533.jpg",
+    "skills": [
+      "Company Strategy",
+      "Final Approvals",
+      "Payroll & Budget Governance"
+    ],
+    "agentModel": "Human Boss",
+    "agentPersona": "Company Boss & Owner with full administrative authority over Manager, Project Manager, and all 5 Employees.",
+    "agentPaused": false,
+    "accountDisabled": false,
+    "onLeave": false,
+    "presence": "ONLINE",
+    "lastLoginAt": "2026-12-04T13:26:09.825Z",
+    "lastLogoutAt": null,
+    "lastDevice": "Edge · Windows",
+    "performanceScore": 100,
+    "monthlySalary": 14500,
+    "bonusThisMonth": 1500,
+    "salaryStatus": "Paid",
+    "workingDaysPerMonth": 22,
+    "daysWorkedThisMonth": 20,
+    "holidaysTakenThisMonth": 0,
+    "weeklyOffDays": "Sat & Sun",
+    "workShift": "09:00 AM – 06:00 PM",
+    "activeComputerApp": "Executive Finance, Payroll & Revenue Board",
+    "computerScreenMode": "EXECUTIVE_FINANCE",
+    "passwordHash": "253787ff549bb89a57492234382fa0ee91a1c9538a576f592e5b6e9fa91332b4",
+    "passwordSalt": "d9a17f21908efa0907541251cf790a8f"
+  },
+  "departments": [
+    {
+      "id": "DEPT-CORE",
+      "name": "Core Product & Operations",
+      "managerId": "E001",
+      "description": "Unified company division managed directly by the Operations Manager and led day-to-day by the Project Manager."
+    }
+  ],
+  "teams": [
+    {
+      "id": "TEAM-01",
+      "name": "Core Delivery Squad",
+      "departmentId": "DEPT-CORE",
+      "leaderId": "E002",
+      "pmId": "E002",
+      "onHoliday": false,
+      "aiAgentName": "Core Delivery Coordinator",
+      "sharedFiles": [
+        {
+          "id": "F-101",
+          "name": "Company_Portal_Architecture_v1.pdf",
+          "fileType": "PDF",
+          "uploadedById": "E002",
+          "uploadedByName": "Sarah Johnson",
+          "createdAt": "2026-12-04T08:52:27.611Z",
+          "summary": "Complete sprint roadmap, API contracts, and UI milestones for the 5-member delivery squad."
+        },
+        {
+          "id": "F-102",
+          "name": "QA_Verification_Checklist_20Cases.xlsx",
+          "fileType": "Excel",
+          "uploadedById": "E006",
+          "uploadedByName": "Nora Collins",
+          "createdAt": "2026-12-04T10:47:27.611Z",
+          "summary": "20 end-to-end verification test cases with pass/fail evidence across auth, tasks, and reporting."
+        }
+      ]
+    }
+  ],
+  "employees": [
+    {
+      "id": "E001",
+      "username": "david.wilson",
+      "name": "David Wilson",
+      "title": "Company Manager",
+      "roleLevel": "MANAGER",
+      "workerKind": "AI",
+      "departmentId": "DEPT-CORE",
+      "teamId": null,
+      "managerId": "OWNER",
+      "avatarUrl": "/src/assets/images/avatar_tech_david_wilson_1796365206689.jpg",
+      "skills": [
+        "Executive Delegation",
+        "Resource Planning",
+        "Delivery Oversight",
+        "Daily Reporting"
+      ],
+      "agentModel": "gemini-4-hydrogen",
+      "agentPersona": "Company Manager reporting directly to the Boss. Translates Boss directives into structured goals for the Project Manager and verifies final company deliverables.",
+      "agentPaused": false,
+      "accountDisabled": false,
+      "onLeave": false,
+      "presence": "ONLINE",
+      "lastLoginAt": "2026-12-04T11:46:27.688Z",
+      "lastLogoutAt": null,
+      "lastDevice": "Chrome 134 · Windows 11",
+      "performanceScore": 97,
+      "monthlySalary": 9200,
+      "bonusThisMonth": 800,
+      "salaryStatus": "Paid",
+      "workingDaysPerMonth": 22,
+      "daysWorkedThisMonth": 19,
+      "holidaysTakenThisMonth": 1,
+      "weeklyOffDays": "Sat & Sun",
+      "workShift": "09:00 AM – 06:00 PM",
+      "activeComputerApp": "LinkedIn Extractor · SaaS Founders in Bengaluru",
+      "computerScreenMode": "MANAGER_OPS",
+      "passwordHash": "b1606ddbfc16a85a577578c3232e116c6715f87536559bf8e5540da6adbd0907",
+      "passwordSalt": "ee8f67b3917acbf7935c1a80ff8aaae2"
+    },
+    {
+      "id": "E002",
+      "username": "sarah.johnson",
+      "name": "Sarah Johnson",
+      "title": "Project Manager",
+      "roleLevel": "PROJECT_MANAGER",
+      "workerKind": "AI",
+      "departmentId": "DEPT-CORE",
+      "teamId": "TEAM-01",
+      "managerId": "E001",
+      "avatarUrl": "/src/assets/images/avatar_sales_sarah_johnson_1796365210188.jpg",
+      "skills": [
+        "Sprint Planning",
+        "Task Allocation",
+        "QA Sign-off",
+        "Timeline Tracking"
+      ],
+      "agentModel": "gemini-4-hydrogen",
+      "agentPersona": "Project Manager reporting to the Company Manager. Leads the 5-employee delivery squad, assigns daily tasks, tracks hours used vs remaining, and verifies evidence before completion.",
+      "agentPaused": false,
+      "accountDisabled": false,
+      "onLeave": false,
+      "presence": "ONLINE",
+      "lastLoginAt": "2026-12-04T11:42:27.736Z",
+      "lastLogoutAt": null,
+      "lastDevice": "Chrome 134 · Windows 11",
+      "performanceScore": 96,
+      "monthlySalary": 7400,
+      "bonusThisMonth": 500,
+      "salaryStatus": "Paid",
+      "workingDaysPerMonth": 22,
+      "daysWorkedThisMonth": 19,
+      "holidaysTakenThisMonth": 0,
+      "weeklyOffDays": "Sat & Sun",
+      "workShift": "09:30 AM – 06:30 PM",
+      "activeComputerApp": "Sprint 4 Kanban & Milestone Tracker",
+      "computerScreenMode": "PM_KANBAN",
+      "passwordHash": "3614c0acb1623652ea51bd6d1cb82f4fa963a5f545c7c2cce40d3db117a5d6af",
+      "passwordSalt": "a433a7470921e3454582f99cdb70f5ce"
+    },
+    {
+      "id": "E003",
+      "username": "ethan.scott",
+      "name": "Ethan Scott",
+      "title": "Frontend Developer",
+      "roleLevel": "EMPLOYEE",
+      "workerKind": "AI",
+      "departmentId": "DEPT-CORE",
+      "teamId": "TEAM-01",
+      "managerId": "E002",
+      "skills": [
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Dashboard UI"
+      ],
+      "agentModel": "gemini-4-hydrogen",
+      "agentPersona": "Frontend Developer building interactive dashboards, organization hierarchy views, and responsive forms under Project Manager Sarah Johnson.",
+      "agentPaused": false,
+      "accountDisabled": false,
+      "onLeave": false,
+      "presence": "ONLINE",
+      "lastLoginAt": "2026-12-04T11:38:27.783Z",
+      "lastLogoutAt": null,
+      "lastDevice": "Chrome 134 · Windows 11",
+      "performanceScore": 94,
+      "monthlySalary": 5600,
+      "bonusThisMonth": 300,
+      "salaryStatus": "Paid",
+      "workingDaysPerMonth": 22,
+      "daysWorkedThisMonth": 18,
+      "holidaysTakenThisMonth": 1,
+      "weeklyOffDays": "Sat & Sun",
+      "workShift": "10:00 AM – 07:00 PM",
+      "activeComputerApp": "VS Code · React + Three.js Build Preview",
+      "computerScreenMode": "FRONTEND_CODE",
+      "passwordHash": "6620402679bc3453b0fd4ee57ae2f11a2136d911c54e39d30ed2000147321d81",
+      "passwordSalt": "415cebaaa9d9370b27c6486764b804e0"
+    },
+    {
+      "id": "E004",
+      "username": "ryan.walker",
+      "name": "Ryan Walker",
+      "title": "Backend Developer",
+      "roleLevel": "EMPLOYEE",
+      "workerKind": "AI",
+      "departmentId": "DEPT-CORE",
+      "teamId": "TEAM-01",
+      "managerId": "E002",
+      "skills": [
+        "Node.js",
+        "REST APIs",
+        "Authentication",
+        "Database Design"
+      ],
+      "agentModel": "gemini-4-hydrogen",
+      "agentPersona": "Backend Developer maintaining secure authentication, role governance APIs, and persistent project/task storage.",
+      "agentPaused": false,
+      "accountDisabled": false,
+      "onLeave": false,
+      "presence": "ONLINE",
+      "lastLoginAt": "2026-12-04T11:34:27.831Z",
+      "lastLogoutAt": null,
+      "lastDevice": "Chrome 134 · Windows 11",
+      "performanceScore": 95,
+      "monthlySalary": 5800,
+      "bonusThisMonth": 350,
+      "salaryStatus": "Paid",
+      "workingDaysPerMonth": 22,
+      "daysWorkedThisMonth": 19,
+      "holidaysTakenThisMonth": 0,
+      "weeklyOffDays": "Sat & Sun",
+      "workShift": "10:00 AM – 07:00 PM",
+      "activeComputerApp": "Express API Server & Live Telemetry Logs",
+      "computerScreenMode": "BACKEND_API",
+      "passwordHash": "0311cc0f4d66af295d29c04ebbcbbf9fa99889a388c7f30141702758f0f69fb8",
+      "passwordSalt": "bfa084d42197007f69d9624c539cd821"
+    },
+    {
+      "id": "E005",
+      "username": "aria.green",
+      "name": "Aria Green",
+      "title": "AI & Automation Engineer",
+      "roleLevel": "EMPLOYEE",
+      "workerKind": "AI",
+      "departmentId": "DEPT-CORE",
+      "teamId": "TEAM-01",
+      "managerId": "E002",
+      "skills": [
+        "Multi-Agent Flows",
+        "Workflow Automation",
+        "Prompt Engineering"
+      ],
+      "agentModel": "gemini-4-hydrogen",
+      "agentPersona": "AI & Automation Engineer building Boss-to-Employee delegation workflows and safety approval gates.",
+      "agentPaused": false,
+      "accountDisabled": false,
+      "onLeave": false,
+      "presence": "ONLINE",
+      "lastLoginAt": "2026-12-04T11:30:27.880Z",
+      "lastLogoutAt": null,
+      "lastDevice": "Chrome 134 · Windows 11",
+      "performanceScore": 95,
+      "monthlySalary": 6100,
+      "bonusThisMonth": 400,
+      "salaryStatus": "Paid",
+      "workingDaysPerMonth": 22,
+      "daysWorkedThisMonth": 18,
+      "holidaysTakenThisMonth": 1,
+      "weeklyOffDays": "Sat & Sun",
+      "workShift": "09:30 AM – 06:30 PM",
+      "activeComputerApp": "AI Agent Pipeline & Approval Orchestrator",
+      "computerScreenMode": "AI_PIPELINE",
+      "passwordHash": "02793419ab7b4782b78c3460bbf94f45d1a84575f99b81113b8e238fe8233340",
+      "passwordSalt": "b2dbfdc17e3385c91fd9c2c94d79b7c6"
+    },
+    {
+      "id": "E006",
+      "username": "nora.collins",
+      "name": "Nora Collins",
+      "title": "QA & Testing Engineer",
+      "roleLevel": "EMPLOYEE",
+      "workerKind": "HUMAN",
+      "departmentId": "DEPT-CORE",
+      "teamId": "TEAM-01",
+      "managerId": "E002",
+      "skills": [
+        "Functional Testing",
+        "Regression Suites",
+        "Evidence Audits"
+      ],
+      "agentModel": "Human Account",
+      "agentPersona": "QA & Testing Engineer verifying deliverables against acceptance criteria and attaching test reports before PM sign-off.",
+      "agentPaused": false,
+      "accountDisabled": false,
+      "onLeave": false,
+      "presence": "ONLINE",
+      "lastLoginAt": "2026-12-04T11:40:27.930Z",
+      "lastLogoutAt": null,
+      "lastDevice": "Chrome 134 · Windows 11",
+      "performanceScore": 94,
+      "monthlySalary": 4900,
+      "bonusThisMonth": 250,
+      "salaryStatus": "Scheduled",
+      "workingDaysPerMonth": 22,
+      "daysWorkedThisMonth": 17,
+      "holidaysTakenThisMonth": 2,
+      "weeklyOffDays": "Sat & Sun",
+      "workShift": "09:30 AM – 06:30 PM",
+      "activeComputerApp": "Automated QA Suite · 20 Regression Tests",
+      "computerScreenMode": "QA_RUNNER",
+      "passwordHash": "35fa14e1ab23e2285fda941846c100a8f0cb05cfafa0a9e8888de299d7c3c4b7",
+      "passwordSalt": "bd755b0326d55807b1c297762092d067"
+    },
+    {
+      "id": "E007",
+      "username": "leo.bennett",
+      "name": "Leo Bennett",
+      "title": "UI/UX & Product Designer",
+      "roleLevel": "EMPLOYEE",
+      "workerKind": "AI",
+      "departmentId": "DEPT-CORE",
+      "teamId": "TEAM-01",
+      "managerId": "E002",
+      "skills": [
+        "UI Systems",
+        "Wireframing",
+        "Usability Audits",
+        "Prototyping"
+      ],
+      "agentModel": "gemini-4-hydrogen",
+      "agentPersona": "UI/UX & Product Designer crafting clean workspace flows, hierarchy layouts, and component clarity.",
+      "agentPaused": false,
+      "accountDisabled": false,
+      "onLeave": false,
+      "presence": "OFFLINE",
+      "lastLoginAt": "2026-12-04T10:27:27.984Z",
+      "lastLogoutAt": "2026-12-04T10:42:27.984Z",
+      "lastDevice": "Chrome 134 · Windows 11",
+      "performanceScore": 92,
+      "monthlySalary": 5100,
+      "bonusThisMonth": 200,
+      "salaryStatus": "Scheduled",
+      "workingDaysPerMonth": 22,
+      "daysWorkedThisMonth": 16,
+      "holidaysTakenThisMonth": 2,
+      "weeklyOffDays": "Sat & Sun",
+      "workShift": "10:00 AM – 07:00 PM",
+      "activeComputerApp": "Design Studio · 3D Office & Dashboard Specs",
+      "computerScreenMode": "DESIGN_STUDIO",
+      "passwordHash": "ec31e620a97c6cab615e5b0c25732fc07ec50e2fefdbfbee4c1873e0d6f7594d",
+      "passwordSalt": "f22287ed841bdec254f3bbde4eae2093"
+    }
+  ],
+  "projects": [
+    {
+      "id": "PRJ-01",
+      "code": "PORTAL-2026",
+      "name": "Enterprise Client & Operations Portal",
+      "description": "Core full-stack workspace with hierarchy management, time tracking, live AI command delegation, and QA verification.",
+      "departmentId": "DEPT-CORE",
+      "pmId": "E002",
+      "teamIds": [
+        "TEAM-01"
+      ],
+      "status": "Active",
+      "deadline": "2026-12-22",
+      "progress": 72,
+      "createdAt": "2026-12-02T06:32:27.984Z"
+    },
+    {
+      "id": "PRJ-02",
+      "code": "AUTO-OPS-V1",
+      "name": "Automated Reporting & Approval Bridge",
+      "description": "Governed Excel/PDF export automation with Boss approval gates and real-time audit trails.",
+      "departmentId": "DEPT-CORE",
+      "pmId": "E002",
+      "teamIds": [
+        "TEAM-01"
+      ],
+      "status": "Active",
+      "deadline": "2026-12-28",
+      "progress": 48,
+      "createdAt": "2026-12-03T04:12:27.984Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "TSK-101",
+      "code": "TITAN-101",
+      "title": "Weekly Executive Delivery & Budget Governance Review",
+      "description": "Review sprint milestones across all 5 employees, validate delivery timelines with PM Sarah Johnson, and brief the Boss.",
+      "projectId": "PRJ-01",
+      "assignedById": "OWNER",
+      "assignedToId": "E001",
+      "teamId": null,
+      "priority": "High",
+      "status": "In Progress",
+      "deadline": "2026-12-12",
+      "estimatedHours": 10,
+      "hoursWorked": 9,
+      "evidenceSummary": "Sprint velocity at 72%; resource allocation balanced across all 5 employees.",
+      "createdAt": "2026-12-04T03:12:27.984Z",
+      "updatedAt": "2026-12-04T13:26:43.881Z",
+      "history": [
+        {
+          "id": "TH-101-1",
+          "status": "Assigned",
+          "actorId": "OWNER",
+          "actorName": "Ajay Sharma",
+          "note": "Assigned weekly delivery oversight to Manager David Wilson.",
+          "timestamp": "2026-12-04T03:12:27.984Z"
+        },
+        {
+          "id": "TH-101-2",
+          "status": "In Progress",
+          "actorId": "E001",
+          "actorName": "David Wilson",
+          "note": "Conducting daily sync with Project Manager Sarah Johnson.",
+          "timestamp": "2026-12-04T11:12:27.984Z"
+        },
+        {
+          "id": "TH-1796390803881-482",
+          "status": "In Progress",
+          "actorId": "OWNER",
+          "actorName": "Ajay Sharma",
+          "note": "Logged +2h work time (9h used, 1h remaining).",
+          "timestamp": "2026-12-04T13:26:43.881Z"
+        }
+      ]
+    },
+    {
+      "id": "TSK-102",
+      "code": "TITAN-102",
+      "title": "Coordinate Sprint 4 Milestones & Evidence Verification",
+      "description": "Track daily work hours across the 5-employee team, review submitted deliverables, and unblock dependencies.",
+      "projectId": "PRJ-01",
+      "assignedById": "E001",
+      "assignedToId": "E002",
+      "teamId": "TEAM-01",
+      "priority": "High",
+      "status": "Under Review",
+      "deadline": "2026-12-13",
+      "estimatedHours": 14,
+      "hoursWorked": 11,
+      "evidenceSummary": "4 of 5 team deliverables on schedule; QA regression suite currently in review.",
+      "evidenceArtifact": "Sprint4_Milestone_Tracker.xlsx",
+      "createdAt": "2026-12-04T03:52:27.984Z",
+      "updatedAt": "2026-12-04T11:22:27.984Z",
+      "history": [
+        {
+          "id": "TH-102-1",
+          "status": "Assigned",
+          "actorId": "E001",
+          "actorName": "David Wilson",
+          "note": "Delegated Sprint 4 coordination to Project Manager Sarah Johnson.",
+          "timestamp": "2026-12-04T03:52:27.984Z"
+        },
+        {
+          "id": "TH-102-2",
+          "status": "Under Review",
+          "actorId": "E002",
+          "actorName": "Sarah Johnson",
+          "note": "Uploaded milestone tracker for Manager audit.",
+          "timestamp": "2026-12-04T11:22:27.984Z"
+        }
+      ]
+    },
+    {
+      "id": "TSK-103",
+      "code": "TITAN-103",
+      "title": "Build Interactive Hierarchy & Member Workload Dashboard",
+      "description": "Implement responsive 4-tier hierarchy cards showing each member’s project, tasks, used hours, and remaining hours.",
+      "projectId": "PRJ-01",
+      "assignedById": "E002",
+      "assignedToId": "E003",
+      "teamId": "TEAM-01",
+      "priority": "High",
+      "status": "Under Review",
+      "deadline": "2026-12-11",
+      "estimatedHours": 16,
+      "hoursWorked": 13.5,
+      "evidenceSummary": "UI components complete with live hour logging and editable member drawer.",
+      "evidenceArtifact": "Hierarchy_Dashboard_PR18.diff",
+      "createdAt": "2026-12-04T04:32:27.984Z",
+      "updatedAt": "2026-12-04T11:17:27.984Z",
+      "history": [
+        {
+          "id": "TH-103-1",
+          "status": "Assigned",
+          "actorId": "E002",
+          "actorName": "Sarah Johnson",
+          "note": "Assigned to Frontend Developer Ethan Scott.",
+          "timestamp": "2026-12-04T04:32:27.984Z"
+        },
+        {
+          "id": "TH-103-2",
+          "status": "Submitted",
+          "actorId": "E003",
+          "actorName": "Ethan Scott",
+          "note": "Submitted responsive React + TypeScript build for PM review.",
+          "timestamp": "2026-12-04T10:52:27.984Z"
+        },
+        {
+          "id": "TH-103-3",
+          "status": "Under Review",
+          "actorId": "E002",
+          "actorName": "Sarah Johnson",
+          "note": "Reviewing layout polish and mobile responsiveness.",
+          "timestamp": "2026-12-04T11:17:27.984Z"
+        }
+      ]
+    },
+    {
+      "id": "TSK-104",
+      "code": "TITAN-104",
+      "title": "Implement Role Governance, Auth & Time-Tracking APIs",
+      "description": "Expose persisted Express routes for editing Boss/Manager/PM/Employee profiles, task hours, and session monitoring.",
+      "projectId": "PRJ-01",
+      "assignedById": "E002",
+      "assignedToId": "E004",
+      "teamId": "TEAM-01",
+      "priority": "Critical",
+      "status": "In Progress",
+      "deadline": "2026-12-12",
+      "estimatedHours": 16,
+      "hoursWorked": 12,
+      "evidenceSummary": "Salted scrypt auth, profile update routes, and atomic JSON persistence live.",
+      "evidenceArtifact": "API_Role_Governance_Spec.json",
+      "createdAt": "2026-12-04T04:52:27.984Z",
+      "updatedAt": "2026-12-04T11:27:27.984Z",
+      "history": [
+        {
+          "id": "TH-104-1",
+          "status": "Assigned",
+          "actorId": "E002",
+          "actorName": "Sarah Johnson",
+          "note": "Assigned to Backend Developer Ryan Walker.",
+          "timestamp": "2026-12-04T04:52:27.984Z"
+        },
+        {
+          "id": "TH-104-2",
+          "status": "In Progress",
+          "actorId": "E004",
+          "actorName": "Ryan Walker",
+          "note": "Completed role update endpoints; adding final audit trail validations.",
+          "timestamp": "2026-12-04T11:27:27.984Z"
+        }
+      ]
+    },
+    {
+      "id": "TSK-105",
+      "code": "TITAN-105",
+      "title": "Configure Boss-to-Employee AI Delegation & Approval Gate",
+      "description": "Wire Gemini command orchestration through Manager and Project Manager with mandatory Boss approval for sensitive external actions.",
+      "projectId": "PRJ-02",
+      "assignedById": "E002",
+      "assignedToId": "E005",
+      "teamId": "TEAM-01",
+      "priority": "High",
+      "status": "Waiting for Approval",
+      "deadline": "2026-12-14",
+      "estimatedHours": 14,
+      "hoursWorked": 10,
+      "evidenceSummary": "Command routing active; awaiting Boss authorization to enable external CRM/Email export connector.",
+      "evidenceArtifact": "AI_Delegation_Policy_Guard.pdf",
+      "createdAt": "2026-12-04T05:22:27.984Z",
+      "updatedAt": "2026-12-04T11:32:27.984Z",
+      "history": [
+        {
+          "id": "TH-105-1",
+          "status": "Assigned",
+          "actorId": "E002",
+          "actorName": "Sarah Johnson",
+          "note": "Assigned to AI & Automation Engineer Aria Green.",
+          "timestamp": "2026-12-04T05:22:27.984Z"
+        },
+        {
+          "id": "TH-105-2",
+          "status": "Waiting for Approval",
+          "actorId": "E005",
+          "actorName": "Aria Green",
+          "note": "Raised Boss approval request before activating external connector.",
+          "timestamp": "2026-12-04T11:32:27.984Z"
+        }
+      ]
+    },
+    {
+      "id": "TSK-106",
+      "code": "TITAN-106",
+      "title": "Execute 20 End-to-End Portal & Role Verification Tests",
+      "description": "Validate Boss, Manager, Project Manager, and 5 Employee login flows, task verification gates, and work-hour math.",
+      "projectId": "PRJ-01",
+      "assignedById": "E002",
+      "assignedToId": "E006",
+      "teamId": "TEAM-01",
+      "priority": "High",
+      "status": "Submitted",
+      "deadline": "2026-12-11",
+      "estimatedHours": 12,
+      "hoursWorked": 9.5,
+      "evidenceSummary": "19/20 test cases passed; 1 minor filter reset edge case logged and verified.",
+      "evidenceArtifact": "QA_Verification_Checklist_20Cases.xlsx",
+      "createdAt": "2026-12-04T06:02:27.984Z",
+      "updatedAt": "2026-12-04T11:34:27.984Z",
+      "history": [
+        {
+          "id": "TH-106-1",
+          "status": "Assigned",
+          "actorId": "E002",
+          "actorName": "Sarah Johnson",
+          "note": "Assigned full QA regression pass to Nora Collins.",
+          "timestamp": "2026-12-04T06:02:27.984Z"
+        },
+        {
+          "id": "TH-106-2",
+          "status": "Submitted",
+          "actorId": "E006",
+          "actorName": "Nora Collins",
+          "note": "Uploaded 20-case verification sheet for PM sign-off.",
+          "timestamp": "2026-12-04T11:34:27.984Z"
+        }
+      ]
+    },
+    {
+      "id": "TSK-107",
+      "code": "TITAN-107",
+      "title": "Design Clean 4-Tier Hierarchy & Role Editor UX Specs",
+      "description": "Create crisp typography, hairline surface layouts, and inline profile editor wireframes for the 8-member workspace.",
+      "projectId": "PRJ-01",
+      "assignedById": "E002",
+      "assignedToId": "E007",
+      "teamId": "TEAM-01",
+      "priority": "Medium",
+      "status": "Verified",
+      "deadline": "2026-12-09",
+      "estimatedHours": 10,
+      "hoursWorked": 10,
+      "evidenceSummary": "Wireframes and design tokens delivered and verified by Project Manager Sarah Johnson.",
+      "evidenceArtifact": "Hierarchy_UX_Design_Specs.pdf",
+      "verifiedById": "E002",
+      "reviewerNote": "Clean spacing and clear visual separation across all 4 tiers.",
+      "createdAt": "2026-12-04T01:12:27.984Z",
+      "updatedAt": "2026-12-04T10:17:27.984Z",
+      "history": [
+        {
+          "id": "TH-107-1",
+          "status": "Assigned",
+          "actorId": "E002",
+          "actorName": "Sarah Johnson",
+          "note": "Assigned UX architecture to Leo Bennett.",
+          "timestamp": "2026-12-04T01:12:27.984Z"
+        },
+        {
+          "id": "TH-107-2",
+          "status": "Verified",
+          "actorId": "E002",
+          "actorName": "Sarah Johnson",
+          "note": "Design system verified and handed off to Frontend.",
+          "timestamp": "2026-12-04T10:17:27.984Z"
+        }
+      ]
+    }
+  ],
+  "conversations": [
+    {
+      "id": "CONV-MAIN",
+      "name": "All Hands — Company Main",
+      "type": "MAIN_COMPANY",
+      "memberIds": [
+        "OWNER",
+        "E001",
+        "E002",
+        "E003",
+        "E004",
+        "E005",
+        "E006",
+        "E007"
+      ],
+      "description": "Boss, Manager, Project Manager, and all 5 Employees"
+    },
+    {
+      "id": "CONV-MGMT",
+      "name": "Leadership Desk (Boss · Manager · PM)",
+      "type": "MANAGEMENT",
+      "memberIds": [
+        "OWNER",
+        "E001",
+        "E002"
+      ],
+      "description": "Executive alignment between Boss, Company Manager, and Project Manager"
+    },
+    {
+      "id": "CONV-TEAM-01",
+      "name": "Core Delivery Squad Chamber",
+      "type": "TEAM_CHAMBER",
+      "teamId": "TEAM-01",
+      "memberIds": [
+        "OWNER",
+        "E001",
+        "E002",
+        "E003",
+        "E004",
+        "E005",
+        "E006",
+        "E007"
+      ],
+      "description": "Daily execution channel for Project Manager Sarah Johnson and the 5-member squad"
+    },
+    {
+      "id": "CONV-DM-E001",
+      "name": "David Wilson",
+      "type": "DIRECT",
+      "memberIds": [
+        "OWNER",
+        "E001"
+      ],
+      "description": "Company Manager (E001)"
+    },
+    {
+      "id": "CONV-DM-E002",
+      "name": "Sarah Johnson",
+      "type": "DIRECT",
+      "memberIds": [
+        "OWNER",
+        "E002"
+      ],
+      "description": "Project Manager (E002)"
+    }
+  ],
+  "messages": [
+    {
+      "id": "MSG-1",
+      "conversationId": "CONV-DM-E001",
+      "senderId": "E001",
+      "senderName": "David Wilson",
+      "senderTitle": "Company Manager",
+      "content": "Good morning Boss. All 5 employees under PM Sarah Johnson are aligned on Enterprise Client Portal (72% complete). Ready for your next directive whenever you want to assign work.",
+      "createdAt": "2026-12-04T10:57:27.984Z",
+      "readByIds": [
+        "OWNER",
+        "E001"
+      ]
+    },
+    {
+      "id": "MSG-2",
+      "conversationId": "CONV-DM-E002",
+      "senderId": "E002",
+      "senderName": "Sarah Johnson",
+      "senderTitle": "Project Manager",
+      "content": "Hi Boss — Leo’s UX specs (TITAN-107) are verified, Ethan & Nora have submitted their work for review, and Aria is waiting on your approval for the external export connector.",
+      "createdAt": "2026-12-04T11:20:27.984Z",
+      "readByIds": [
+        "OWNER",
+        "E002"
+      ]
+    },
+    {
+      "id": "MSG-3",
+      "conversationId": "CONV-TEAM-01",
+      "senderId": "E002",
+      "senderName": "Sarah Johnson",
+      "senderTitle": "Project Manager",
+      "content": "Team check-in: please log your updated work hours before 6 PM so the Boss dashboard reflects exact remaining time for Sprint 4.",
+      "createdAt": "2026-12-04T11:04:27.984Z",
+      "readByIds": [
+        "OWNER",
+        "E002",
+        "E003",
+        "E004",
+        "E005",
+        "E006"
+      ]
+    },
+    {
+      "id": "MSG-4",
+      "conversationId": "CONV-TEAM-01",
+      "senderId": "E003",
+      "senderName": "Ethan Scott",
+      "senderTitle": "Frontend Developer",
+      "content": "Logged 13.5h out of 16h on TITAN-103. Hierarchy cards and member workload drawer are ready for final PM review.",
+      "attachmentName": "Hierarchy_Dashboard_PR18.diff",
+      "linkedTaskId": "TSK-103",
+      "createdAt": "2026-12-04T11:16:27.984Z",
+      "readByIds": [
+        "OWNER",
+        "E002",
+        "E003"
+      ]
+    },
+    {
+      "id": "MSG-5",
+      "conversationId": "CONV-MAIN",
+      "senderId": "E001",
+      "senderName": "David Wilson",
+      "senderTitle": "Company Manager",
+      "content": "Company structure is active: 1 Boss, 1 Manager, 1 Project Manager, and 5 Employees. Every role, task, and work-hour balance is tracked live.",
+      "createdAt": "2026-12-04T10:22:27.984Z",
+      "readByIds": [
+        "OWNER",
+        "E001"
+      ]
+    }
+  ],
+  "approvals": [
+    {
+      "id": "APR-01",
+      "title": "Authorize Official Client Email & Report Export Connector",
+      "category": "Integration Credentials",
+      "requestedById": "E005",
+      "requestedByName": "Aria Green",
+      "description": "Allow the Automated Reporting Bridge (PRJ-02) to export verified weekly status PDFs via official OAuth integration. No raw passwords stored.",
+      "impactScope": "Read/Export verified sprint summaries for Boss sign-off",
+      "status": "Pending",
+      "linkedTaskId": "TSK-105",
+      "createdAt": "2026-12-04T11:28:27.984Z"
+    },
+    {
+      "id": "APR-02",
+      "title": "Approve Production Release Window for Client Portal v1.0",
+      "category": "External Release",
+      "requestedById": "E002",
+      "requestedByName": "Sarah Johnson",
+      "description": "Deploy Enterprise Client & Operations Portal after QA Engineer Nora Collins completes final verification on test case #20.",
+      "impactScope": "Production web deployment (Core Delivery Squad)",
+      "status": "Pending",
+      "linkedTaskId": "TSK-106",
+      "createdAt": "2026-12-04T10:47:27.984Z"
+    }
+  ],
+  "commandRuns": [
+    {
+      "id": "CMD-01",
+      "issuedById": "OWNER",
+      "issuedByName": "Ajay Sharma",
+      "targetId": "E001",
+      "targetName": "David Wilson (Company Manager)",
+      "instruction": "Enterprise Client Portal ka Sprint 4 complete karo, QA verification evidence attach karo aur har employee ka time tracking update rakho.",
+      "deadline": "2026-12-22",
+      "executiveSummary": "Manager David Wilson delegated Sprint 4 to Project Manager Sarah Johnson, who distributed frontend, backend, AI, QA, and UX tasks across all 5 employees with live work-hour tracking.",
+      "stages": [
+        {
+          "stageOrder": 1,
+          "level": "Department Manager",
+          "actorId": "E001",
+          "actorName": "David Wilson",
+          "actorTitle": "Company Manager",
+          "actionSummary": "Received Boss directive, set sprint deadline for Dec 22, and routed execution plan to Project Manager.",
+          "status": "Completed"
+        },
+        {
+          "stageOrder": 2,
+          "level": "Project Manager",
+          "actorId": "E002",
+          "actorName": "Sarah Johnson",
+          "actorTitle": "Project Manager",
+          "actionSummary": "Allocated 5 scoped deliverables across Ethan, Ryan, Aria, Nora, and Leo with explicit hour budgets.",
+          "status": "Completed",
+          "deliverable": "Sprint4_Milestone_Tracker.xlsx"
+        },
+        {
+          "stageOrder": 3,
+          "level": "Team Execution",
+          "actorId": "E003",
+          "actorName": "Ethan Scott",
+          "actorTitle": "Frontend Developer",
+          "actionSummary": "Built responsive 4-tier hierarchy and member detail drawer (13.5h worked, 2.5h remaining).",
+          "status": "In Progress",
+          "deliverable": "Hierarchy_Dashboard_PR18.diff"
+        },
+        {
+          "stageOrder": 4,
+          "level": "Verification",
+          "actorId": "E006",
+          "actorName": "Nora Collins",
+          "actorTitle": "QA & Testing Engineer",
+          "actionSummary": "Executed 19/20 verification test cases and submitted evidence report for PM sign-off.",
+          "status": "Verified",
+          "deliverable": "QA_Verification_Checklist_20Cases.xlsx"
+        }
+      ],
+      "createdTaskIds": [
+        "TSK-103",
+        "TSK-104",
+        "TSK-106"
+      ],
+      "createdApprovalId": "APR-01",
+      "createdAt": "2026-12-04T08:52:27.984Z"
+    }
+  ],
+  "automationPolicies": [
+    {
+      "appName": "Google Chrome (Verified Research)",
+      "category": "Browser",
+      "allowed": true,
+      "requiresApproval": false,
+      "permittedActions": "Read approved docs and dashboards; external submissions require Boss approval"
+    },
+    {
+      "appName": "Microsoft Excel / CSV Export",
+      "category": "Office",
+      "allowed": true,
+      "requiresApproval": false,
+      "permittedActions": "Generate structured sprint trackers and QA verification reports"
+    },
+    {
+      "appName": "VS Code / Build Runner",
+      "category": "IDE",
+      "allowed": true,
+      "requiresApproval": false,
+      "permittedActions": "Run TypeScript checks, unit tests, and workspace builds"
+    },
+    {
+      "appName": "External Email & Client Release",
+      "category": "System",
+      "allowed": false,
+      "requiresApproval": true,
+      "permittedActions": "Strictly locked behind explicit Boss approval before execution"
+    }
+  ],
+  "automationRuns": [
+    {
+      "id": "AUTO-01",
+      "employeeId": "E006",
+      "employeeName": "Nora Collins",
+      "appName": "Microsoft Excel / CSV Export",
+      "actionTitle": "Export 20-Case QA Verification Sheet",
+      "status": "Completed",
+      "evidenceLog": "Generated QA_Verification_Checklist_20Cases.xlsx with 19 passed and 1 verified fix.",
+      "outputFile": "QA_Verification_Checklist_20Cases.xlsx",
+      "startedAt": "2026-12-04T10:37:27.984Z",
+      "endedAt": "2026-12-04T10:47:27.984Z"
+    },
+    {
+      "id": "AUTO-02",
+      "employeeId": "E005",
+      "employeeName": "Aria Green",
+      "appName": "External Email & Client Release",
+      "actionTitle": "Sync Weekly Status Export Connector",
+      "status": "Waiting Approval",
+      "evidenceLog": "Paused awaiting Boss decision on APR-01 before external sync.",
+      "startedAt": "2026-12-04T11:28:27.984Z"
+    }
+  ],
+  "automationEmergencyStopped": false,
+  "officePolicy": {
+    "monthLabel": "December 2026",
+    "currency": "$",
+    "monthlyBudget": 82000,
+    "workingDaysSchedule": "Monday – Friday (5-Day Week)",
+    "officeHours": "09:30 AM – 06:30 PM",
+    "totalWorkingDaysInMonth": 22,
+    "totalHolidaysInMonth": 3
+  },
+  "holidays": [
+    {
+      "id": "HOL-01",
+      "date": "2026-12-18",
+      "title": "Studio Team Recharge Day",
+      "type": "Company Holiday",
+      "notes": "Paid studio-wide break after Sprint 4 production handoff."
+    },
+    {
+      "id": "HOL-02",
+      "date": "2026-12-25",
+      "title": "Christmas Day",
+      "type": "Public Holiday",
+      "notes": "Office closed for all 8 members (paid public holiday)."
+    },
+    {
+      "id": "HOL-03",
+      "date": "2026-12-31",
+      "title": "New Year Eve Early Close",
+      "type": "Optional Leave",
+      "notes": "Half-day shift (09:30 AM – 01:30 PM) or optional paid leave."
+    }
+  ],
+  "monthlyExpenses": [
+    {
+      "id": "EXP-01",
+      "title": "Studio Office Lease & Co-Working Floor",
+      "category": "Office Rent",
+      "vendor": "Skyline Commercial Towers",
+      "amount": 4800,
+      "dueDate": "2026-12-01",
+      "status": "Paid",
+      "notes": "Monthly lease for 8-desk main floor, meeting zone & lounge."
+    },
+    {
+      "id": "EXP-02",
+      "title": "Cloud Hosting, GPU & Gemini AI API Usage",
+      "category": "Cloud & AI APIs",
+      "vendor": "Google Cloud Platform",
+      "amount": 1650,
+      "dueDate": "2026-12-10",
+      "status": "Paid",
+      "notes": "Production Cloud Run, staging servers, and Gemini orchestration calls."
+    },
+    {
+      "id": "EXP-03",
+      "title": "Team SaaS & Design Licenses (8 Seats)",
+      "category": "Software & Tools",
+      "vendor": "GitHub · Figma · Workspace",
+      "amount": 720,
+      "dueDate": "2026-12-08",
+      "status": "Paid",
+      "notes": "Seat licenses for Boss, Manager, PM, and 5 Employees."
+    },
+    {
+      "id": "EXP-04",
+      "title": "Fiber Gigabit Internet & Electricity",
+      "category": "Utilities & Internet",
+      "vendor": "Metro Fiber & Power Co.",
+      "amount": 540,
+      "dueDate": "2026-12-15",
+      "status": "Scheduled",
+      "notes": "Dual redundant fiber lines and studio climate control."
+    },
+    {
+      "id": "EXP-05",
+      "title": "Workstation Upgrades & Office Pantry",
+      "category": "Hardware & Pantry",
+      "vendor": "Studio Supply Hub",
+      "amount": 890,
+      "dueDate": "2026-12-20",
+      "status": "Scheduled",
+      "notes": "Dual-monitor arms, coffee bar restock, and ergonomic accessories."
+    }
+  ],
+  "loginLogs": [
+    {
+      "id": "LOG-1796390770091",
+      "employeeId": "OWNER",
+      "username": "owner",
+      "name": "Ajay Sharma",
+      "event": "LOGIN_SUCCESS",
+      "device": "Edge · Windows",
+      "timestamp": "2026-12-04T13:26:09.825Z"
+    },
+    {
+      "id": "LOG-1796389919627",
+      "employeeId": "OWNER",
+      "username": "owner",
+      "name": "Ajay Sharma",
+      "event": "LOGIN_SUCCESS",
+      "device": "Web Browser · Desktop",
+      "timestamp": "2026-12-04T13:11:59.577Z"
+    },
+    {
+      "id": "LOG-1796389852711",
+      "employeeId": "OWNER",
+      "username": "owner",
+      "name": "Ajay Sharma",
+      "event": "LOGIN_SUCCESS",
+      "device": "Web Browser · Desktop",
+      "timestamp": "2026-12-04T13:10:52.629Z"
+    },
+    {
+      "id": "LOG-1796389796405",
+      "employeeId": "OWNER",
+      "username": "owner",
+      "name": "Ajay Sharma",
+      "event": "LOGIN_SUCCESS",
+      "device": "Web Browser · Desktop",
+      "timestamp": "2026-12-04T13:09:56.322Z"
+    },
+    {
+      "id": "LOG-1796386867433",
+      "employeeId": "OWNER",
+      "username": "owner",
+      "name": "Ajay Sharma",
+      "event": "LOGIN_SUCCESS",
+      "device": "Chrome · Windows",
+      "timestamp": "2026-12-04T12:21:07.348Z"
+    },
+    {
+      "id": "LOG-1796385408706",
+      "employeeId": "OWNER",
+      "username": "owner",
+      "name": "Ajay Sharma",
+      "event": "LOGIN_SUCCESS",
+      "device": "Web Browser · Desktop",
+      "timestamp": "2026-12-04T11:56:48.657Z"
+    },
+    {
+      "id": "LOG-1796385228075",
+      "employeeId": "UNKNOWN",
+      "username": "ajay.owner",
+      "name": "ajay.owner",
+      "event": "LOGIN_FAILED",
+      "device": "Web Browser · Desktop",
+      "timestamp": "2026-12-04T11:53:48.075Z",
+      "reason": "Account not found"
+    },
+    {
+      "id": "LOG-1",
+      "employeeId": "OWNER",
+      "username": "owner",
+      "name": "Ajay Sharma",
+      "event": "LOGIN_SUCCESS",
+      "device": "Chrome 134 · Windows 11",
+      "timestamp": "2026-12-04T11:50:27.984Z"
+    },
+    {
+      "id": "LOG-2",
+      "employeeId": "E001",
+      "username": "david.wilson",
+      "name": "David Wilson",
+      "event": "LOGIN_SUCCESS",
+      "device": "Chrome 134 · Windows 11",
+      "timestamp": "2026-12-04T11:46:27.984Z"
+    },
+    {
+      "id": "LOG-3",
+      "employeeId": "E002",
+      "username": "sarah.johnson",
+      "name": "Sarah Johnson",
+      "event": "LOGIN_SUCCESS",
+      "device": "Chrome 134 · macOS",
+      "timestamp": "2026-12-04T11:42:27.984Z"
+    },
+    {
+      "id": "LOG-4",
+      "employeeId": "E006",
+      "username": "nora.collins",
+      "name": "Nora Collins",
+      "event": "LOGIN_SUCCESS",
+      "device": "Edge 133 · Windows 11",
+      "timestamp": "2026-12-04T11:40:27.984Z"
+    },
+    {
+      "id": "LOG-5",
+      "employeeId": "E007",
+      "username": "leo.bennett",
+      "name": "Leo Bennett",
+      "event": "LOGOUT",
+      "device": "Chrome 134 · macOS",
+      "timestamp": "2026-12-04T10:42:27.984Z"
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "AUD-1796390803881-772",
+      "actorId": "OWNER",
+      "actorName": "Ajay Sharma",
+      "category": "Task",
+      "action": "Logged work hours on TITAN-101 (9h / 10h)",
+      "target": "TSK-101",
+      "timestamp": "2026-12-04T13:26:43.881Z"
+    },
+    {
+      "id": "AUD-1796390770092-21",
+      "actorId": "OWNER",
+      "actorName": "Ajay Sharma",
+      "category": "Auth",
+      "action": "Logged in from Edge · Windows",
+      "target": "owner",
+      "timestamp": "2026-12-04T13:26:10.092Z"
+    },
+    {
+      "id": "AUD-1796389919711-325",
+      "actorId": "OWNER",
+      "actorName": "Ajay Sharma",
+      "category": "Task",
+      "action": "Deleted LinkedIn extraction job \"Smoke Test LinkedIn Leads\"",
+      "target": "LI-01-9645",
+      "timestamp": "2026-12-04T13:11:59.711Z"
+    },
+    {
+      "id": "AUD-1796389919671-671",
+      "actorId": "OWNER",
+      "actorName": "Ajay Sharma",
+      "category": "Task",
+      "action": "LinkedIn job LI-01-9645 marked Paused",
+      "target": "LI-01-9645",
+      "timestamp": "2026-12-04T13:11:59.671Z"
+    },
+    {
+      "id": "AUD-1796389919646-4",
+      "actorId": "OWNER",
+      "actorName": "Ajay Sharma",
+      "category": "Task",
+      "action": "Assigned continuous 1m LinkedIn extraction (LI-01-9645) to David Wilson",
+      "target": "LI-01-9645",
+      "timestamp": "2026-12-04T13:11:59.646Z"
+    },
+    {
+      "id": "AUD-1796389919645-724",
+      "actorId": "OWNER",
+      "actorName": "Ajay Sharma",
+      "category": "Task",
+      "action": "Assigned task \"Smoke Test LinkedIn Leads\" to David Wilson",
+      "target": "TSK-108",
+      "timestamp": "2026-12-04T13:11:59.645Z"
+    },
+    {
+      "id": "AUD-1796389919627-479",
+      "actorId": "OWNER",
+      "actorName": "Ajay Sharma",
+      "category": "Auth",
+      "action": "Logged in from Web Browser · Desktop",
+      "target": "owner",
+      "timestamp": "2026-12-04T13:11:59.627Z"
+    },
+    {
+      "id": "AUD-1796389852711-353",
+      "actorId": "OWNER",
+      "actorName": "Ajay Sharma",
+      "category": "Auth",
+      "action": "Logged in from Web Browser · Desktop",
+      "target": "owner",
+      "timestamp": "2026-12-04T13:10:52.711Z"
+    },
+    {
+      "id": "AUD-1796389796406-781",
+      "actorId": "OWNER",
+      "actorName": "Ajay Sharma",
+      "category": "Auth",
+      "action": "Logged in from Web Browser · Desktop",
+      "target": "owner",
+      "timestamp": "2026-12-04T13:09:56.406Z"
+    },
+    {
+      "id": "AUD-1796386867433-283",
+      "actorId": "OWNER",
+      "actorName": "Ajay Sharma",
+      "category": "Auth",
+      "action": "Logged in from Chrome · Windows",
+      "target": "owner",
+      "timestamp": "2026-12-04T12:21:07.433Z"
+    },
+    {
+      "id": "AUD-1796385408706-425",
+      "actorId": "OWNER",
+      "actorName": "Ajay Sharma",
+      "category": "Auth",
+      "action": "Logged in from Web Browser · Desktop",
+      "target": "owner",
+      "timestamp": "2026-12-04T11:56:48.706Z"
+    },
+    {
+      "id": "AUD-1",
+      "actorId": "OWNER",
+      "actorName": "Ajay Sharma",
+      "category": "Account",
+      "action": "Initialized 1 Boss · 1 Manager · 1 Project Manager · 5 Employees workspace",
+      "target": "TITAN OS",
+      "timestamp": "2026-12-04T08:32:27.984Z"
+    },
+    {
+      "id": "AUD-2",
+      "actorId": "E002",
+      "actorName": "Sarah Johnson",
+      "category": "Task",
+      "action": "Verified TITAN-107 UX design specs submitted by Leo Bennett",
+      "target": "TSK-107",
+      "timestamp": "2026-12-04T10:17:27.984Z"
+    },
+    {
+      "id": "AUD-3",
+      "actorId": "E005",
+      "actorName": "Aria Green",
+      "category": "Approval",
+      "action": "Submitted APR-01 for Boss authorization on external report connector",
+      "target": "APR-01",
+      "timestamp": "2026-12-04T11:28:27.984Z"
+    },
+    {
+      "id": "AUD-4",
+      "actorId": "E006",
+      "actorName": "Nora Collins",
+      "category": "Task",
+      "action": "Submitted 20-case QA verification checklist for PM review",
+      "target": "TSK-106",
+      "timestamp": "2026-12-04T11:34:27.984Z"
+    }
+  ],
+  "linkedinJobs": []
+}

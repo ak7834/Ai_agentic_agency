@@ -1,0 +1,6 @@
+{
+  "name": "TITAN — AI Agentic Company OS",
+  "description": "Virtual company operating system with 50 employee accounts, 10 team chambers, live AI chain-of-command orchestration, drag-and-drop org chart, internal chat, and owner governance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
