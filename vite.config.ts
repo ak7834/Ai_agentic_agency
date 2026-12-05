@@ -5,7 +5,7 @@ import path from 'path';
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-  base: '/Ai_agentic_agency/',
+  base: '/',
   plugins: [
     react(),
     tailwindcss(),
