@@ -8,7 +8,7 @@ import type {
 } from '../src/types';
 import type { DatabaseState } from './seed';
 
-const MODEL = 'gemini-4-hydrogen';
+const MODEL = 'gemini-2.5-flash';
 
 function getClient(): GoogleGenAI {
   const apiKey = process.env.GEMINI_API_KEY;
